@@ -3,6 +3,7 @@
 ## TODO
 - [ ] Cleaning/ refactoring
     - [ ] Dependency functions for different user types
+- [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
 
 
