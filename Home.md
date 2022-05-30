@@ -5,10 +5,19 @@
     - [ ] Dependency functions for different user types
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
+- [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
+- [ ] What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
+- [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
+- [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
 
+## THESIS
+- [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
 
 
+## TRY
+- [ ] [fastapi-users](https://github.com/fastapi-users/fastapi-users)
+- [ ] [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
 
 
 ## DEV
@@ -28,3 +37,12 @@
 ##### GIT
 
 - `git clone Work:username/repo.git`
+
+##### REFERENCES
+
+- [Quiz API](https://quizapi.io/docs/1.0/endpoints)
+- [Django quiz app](https://data-flair.training/blogs/create-quiz-application-python-django/)
+- [Django quiz app 2](https://techvidvan.com/tutorials/quiz-web-app-python-django/)
+- [Google search](https://www.google.com/search?q=python+models+for+quiz+taking&oq=python+models+for+quiz+taking&aqs=chrome..69i57.6841j0j7&sourceid=chrome&ie=UTF-8)
+- [Quiz models](https://github.com/learningequality/kolibri/blob/release-v0.15.x/kolibri/core/exams/models.py)
+- 
