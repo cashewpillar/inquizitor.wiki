@@ -2,7 +2,7 @@
 
 ## TODO
 - [ ] Cleaning/ refactoring
-    - [ ] [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions for different user types 
+    - [ ] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [ ] gitignore logs
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
