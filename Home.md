@@ -11,6 +11,7 @@
 - [ ] What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
+- [ ] https://pypi.org/project/black/
 
 
 ## THESIS
