@@ -3,6 +3,7 @@
 ## TODO
 - [ ] Cleaning/ refactoring
     - [ ] [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions for different user types 
+- [ ] add documentation to readme (either screenshot or convert interactive doc to html)
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
 - [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
