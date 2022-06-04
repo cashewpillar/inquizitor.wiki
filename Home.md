@@ -3,8 +3,10 @@
 ## TODO
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
+    - [ ] branch `get-results-teacher` > `rapid-dev`
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+- [ ] automated tests for read-quizzes of current user + read-questions
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
 - [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
@@ -48,4 +50,8 @@
 - [Django quiz app 2](https://techvidvan.com/tutorials/quiz-web-app-python-django/)
 - [Google search](https://www.google.com/search?q=python+models+for+quiz+taking&oq=python+models+for+quiz+taking&aqs=chrome..69i57.6841j0j7&sourceid=chrome&ie=UTF-8)
 - [Quiz models](https://github.com/learningequality/kolibri/blob/release-v0.15.x/kolibri/core/exams/models.py)
-- 
+- Canvas [Quizzes](https://canvas.instructure.com/doc/api/quizzes.html#method.quizzes/quizzes_api.index), [Quiz Questions](https://canvas.instructure.com/doc/api/quiz_questions.html), [Poll Choices](https://canvas.instructure.com/doc/api/poll_choices.html)
+- searching...
+    - [github query: quiz, python](https://github.com/topics/quiz?l=python)
+    - [github query: quiz api, python](https://github.com/search?l=Python&p=3&q=quiz+api&type=Repositories)
+    - [github topic: api](https://github.com/topics/api?l=python)
