@@ -1,5 +1,3 @@
-# inquizitor wiki
-
 ## TODO
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
