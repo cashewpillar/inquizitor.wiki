@@ -1,7 +1,8 @@
 ## TODO
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
-    - [ ] branch `get-results-teacher` > `rapid-dev`
+    - [x] branch `get-results-teacher` > `rapid-dev`
+    - [ ] @ branch `rapid-dev` pull main & clean models
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
 - [ ] automated tests for read-quizzes of current user + read-questions
