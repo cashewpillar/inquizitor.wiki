@@ -2,10 +2,11 @@
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
     - [x] branch `get-results-teacher` > `rapid-dev`
-    - [ ] @ branch `rapid-dev` pull main & clean models
+    - [ ] @ branch `rapid-dev` 
+        - [ ] pull main & clean models
+        - [ ] automated tests for read-quizzes of current user, taking into account multiple attempts
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
-- [ ] automated tests for read-quizzes of current user + read-questions
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
 - [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
