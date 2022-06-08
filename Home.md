@@ -22,7 +22,7 @@
 
 ## THESIS
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
-
+- [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
 
 ## TRY
 - [ ] [fastapi-users](https://github.com/fastapi-users/fastapi-users)
