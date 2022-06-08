@@ -6,6 +6,7 @@
         - [x] pull main
         - [ ] clean models
         - [ ] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt
+            - test directly @ test_answers: TestRetakeQuiz by manually creating answer and attempt objects
         - [ ] main, rapid-dev, diff:
             1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
             2. get_attempt > return annotation = models.QuizAttempt
