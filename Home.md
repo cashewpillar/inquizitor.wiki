@@ -5,6 +5,7 @@
     - [ ] @ branch `rapid-dev` 
         - [x] pull main
         - [ ] clean models
+        - [ ] student: read answers: validate date accessed
         - [ ] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt
             - test directly @ test_answers: TestRetakeQuiz by manually creating answer and attempt objects
         - [ ] main, rapid-dev, diff:
