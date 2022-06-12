@@ -2,15 +2,15 @@
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
     - [x] branch `get-results-teacher` > `rapid-dev`
-    - [ ] @ branch `rapid-dev` 
+    - [ ] cleaning @ branch `rapid-dev` 
         - [x] pull main
         - [x] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt'
         - [ ] review and refactor crud methods for each model
             - [ ] quiz
-            - [ ] attempt
+            - [x] attempt
             - [ ] question
             - [ ] choice
-            - [ ] answer
+            - [x] answer
         - [ ] student: read answers: validate date accessed
         - [ ] main, rapid-dev, diff:
             1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
