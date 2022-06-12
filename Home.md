@@ -34,6 +34,7 @@
 ## TRY
 - [ ] [fastapi-users](https://github.com/fastapi-users/fastapi-users)
 - [ ] [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
+- [ ] integrate with auth0 or firebase
 
 
 ## DEV
