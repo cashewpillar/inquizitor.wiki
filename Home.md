@@ -4,7 +4,6 @@
     - [x] branch `get-results-teacher` > `rapid-dev`
     - [ ] @ branch `rapid-dev` 
         - [x] pull main
-        - [ ] clean models
         - [ ] student: read answers: validate date accessed
         - [ ] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt
             - test directly @ test_answers: TestRetakeQuiz by manually creating answer and attempt objects
@@ -13,6 +12,7 @@
             2. get_attempt > return annotation = models.QuizAttempt
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+- [ ] clean models
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
 - [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
