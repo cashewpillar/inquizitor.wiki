@@ -26,7 +26,6 @@
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 - [ ] https://pypi.org/project/black/
 
-
 ## THESIS
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
 - [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
@@ -39,17 +38,13 @@
 
 ## DEV
 
-##### FASTAPI SHEET
+- [HTTPie](https://github.com/httpie/httpie): user-friendly command-line HTTP client for the API era
+- [Black](https://black.vercel.app/): uncompromising Python code formatter, makes code review faster by producing the smallest diffs possible
 
-- [path parameter types | data conversion | data parsing](https://fastapi.tiangolo.com/tutorial/path-params/#path-parameters-with-types)
-
-
-##### SUBLIME3 SHEET
+##### SUBLIME3
 
 - [vertical split](https://forum.sublimetext.com/t/how-to-split-window-vertically/3652/2) USE: alt+shift+8
-- [google search](https://www.google.com/search?q=sublime+text+split+screen+vertically&oq=sublime+text+split+screen+vertically&aqs=chrome..69i57j0l2j0i22i30l7.7151j0j7&sourceid=chrome&ie=UTF-8)
 - [switch editor window](https://stackoverflow.com/questions/38447486/in-sublime-how-to-switch-between-panels-in-a-2-column-view/38447556)
-- [space to tabs](https://stackoverflow.com/questions/22529265/sublime-text-3-convert-spaces-to-tabs)
 
 ##### GIT
 
