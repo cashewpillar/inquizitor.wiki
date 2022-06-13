@@ -9,6 +9,7 @@
         - [ ] main, rapid-dev, diff:
             1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
             2. get_attempt > return annotation = models.QuizAttempt
+    - [ ] https://pypi.org/project/black/
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
@@ -19,7 +20,6 @@
 - [ ] What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
-- [ ] https://pypi.org/project/black/
 
 ## THESIS
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
