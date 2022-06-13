@@ -36,16 +36,16 @@
 - [HTTPie](https://github.com/httpie/httpie): user-friendly command-line HTTP client for the API era
 - [Black](https://black.vercel.app/): uncompromising Python code formatter, makes code review faster by producing the smallest diffs possible
 
-##### SUBLIME3
+**SUBLIME3**
 
 - [vertical split](https://forum.sublimetext.com/t/how-to-split-window-vertically/3652/2) USE: alt+shift+8
 - [switch editor window](https://stackoverflow.com/questions/38447486/in-sublime-how-to-switch-between-panels-in-a-2-column-view/38447556)
 
-##### GIT
+**GIT**
 
 - `git clone Work:username/repo.git`
 
-##### REFERENCES
+**REFERENCES**
 
 - [Quiz API](https://quizapi.io/docs/1.0/endpoints)
 - [Django quiz app](https://data-flair.training/blogs/create-quiz-application-python-django/)
