@@ -5,18 +5,13 @@
     - [ ] cleaning @ branch `rapid-dev` 
         - [x] pull main
         - [x] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt'
-        - [ ] review and refactor crud methods for each model
-            - [ ] quiz
-            - [x] attempt
-            - [ ] question
-            - [ ] choice
-            - [x] answer
-        - [ ] student: read answers: validate date accessed
+        - [x] review and refactor crud methods for each model
         - [ ] main, rapid-dev, diff:
             1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
             2. get_attempt > return annotation = models.QuizAttempt
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+- [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
 - [ ] clean models
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] Tables for input device data (cheating detection feature)
