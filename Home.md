@@ -21,6 +21,17 @@
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
+## INPUT DEVICE DATA
+#### MODELS OUTLINE
+1. Blur
+2. Focus
+3. Copy
+4. Paste
+5. Left-click 
+6. Right-click
+7. Double-click
+* refer to thesis doc & frontend
+
 ## THESIS
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
 - [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
