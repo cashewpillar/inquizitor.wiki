@@ -22,11 +22,12 @@
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
 ## INPUT DEVICE DATA
-#### MODELS OUTLINE
-1. Blur
-2. Focus
-3. Copy
-4. Paste
+#### MODELS OUTLINE (FOR REVIEW)
+*Attributes in common: quiz_id, student_id, attempt_id, question_id
+1. Blur (timestamp, x-y coordinate)
+2. Focus (timestamp, x-y coordinate)
+3. Copy (timestamp, content)
+4. Paste (timestamp, content, loc)
 5. Left-click 
 6. Right-click
 7. Double-click
