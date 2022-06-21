@@ -12,6 +12,8 @@
     - [ ] https://pypi.org/project/black/
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+- [ ] read-answers endpoint, is it necessary?
+- [ ] test util for letting student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
 - [ ] clean models
 - [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
