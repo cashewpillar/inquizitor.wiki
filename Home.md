@@ -9,11 +9,10 @@
     - [ ] test api using ^
 - [ ] Clean the quiz models, remove unnecessary fields, also see https://github.com/Iionsroar/inquizitor/issues/15
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
-- [ ] test util for letting student to answer stuff prior
+- [ ] Add Test utility for letting a student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
-- [ ] Check out JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
-- [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
-- [ ] Ponder: What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
+- [ ] Investigate JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
+- [ ] Ponder what happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
@@ -36,6 +35,7 @@
 ## TRY
 - [fastapi-users](https://github.com/fastapi-users/fastapi-users)
 - [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
+- [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
 - integrate with auth0 or firebase
 
 
