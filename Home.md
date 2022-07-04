@@ -1,19 +1,19 @@
 ## TODO
-- [ ] Cleaning/ refactoring
+- [ ] Clean/ refactore code
     - [ ] review and merge rapid-dev
     - [ ] run https://pypi.org/project/black/ on main to clean the codebase
-- [ ] Tables for input device data (cheating detection feature)
+- [ ] Add tables for input device data (cheating detection feature)
     - [ ] search dummy mouse data to identify other necessary fields
     - [ ] create models
     - [ ] test crud using dummy mouse data from web
     - [ ] test api using ^
-- [ ] read-answers endpoint, is it necessary?
+- [ ] clean models
+- [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] test util for letting student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
-- [ ] clean models
-- [ ] Check out on JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
+- [ ] Check out JWT authentication via FastAPI [issue](https://github.com/Iionsroar/inquizitor/security/dependabot/2)
 - [ ] [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
-- [ ] What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
+- [ ] Ponder: What happens when a question is left unanswered? see `\inquizitor\inquizitor\tests\api\api_v1\test_answers.py`
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
