@@ -1,10 +1,7 @@
 ## TODO
 - [ ] Cleaning/ refactoring
-    - [ ] cleaning @ branch `rapid-dev` 
-        - [ ] main, rapid-dev, diff:
-            1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
-            2. get_attempt > return annotation = models.QuizAttempt
-    - [ ] https://pypi.org/project/black/
+    - [ ] review and merge rapid-dev
+    - [ ] run https://pypi.org/project/black/ on main to clean the codebase
 - [ ] read-answers endpoint, is it necessary?
 - [ ] test util for letting student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
