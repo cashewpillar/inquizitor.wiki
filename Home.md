@@ -7,7 +7,7 @@
     - [ ] create models
     - [ ] test crud using dummy mouse data from web
     - [ ] test api using ^
-- [ ] clean models
+- [ ] Clean the quiz models, remove unnecessary fields, also see https://github.com/Iionsroar/inquizitor/issues/15
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] test util for letting student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
