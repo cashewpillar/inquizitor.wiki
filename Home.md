@@ -25,11 +25,11 @@
 
 ## INPUT DEVICE DATA
 #### MODELS OUTLINE (FOR REVIEW)
-*Attributes in common: quiz_id, student_id, attempt_id, question_id
-1. Blur (timestamp, x-y coordinate)
-2. Focus (timestamp, x-y coordinate)
-3. Copy (timestamp, content)
-4. Paste (timestamp, content, loc)
+*Attributes in common: quiz_id, student_id, attempt_id, question_id, timestamp
+1. Blur (x-y coordinate)
+2. Focus (x-y coordinate)
+3. Copy (content)
+4. Paste (content, location pasted)
 5. Left-click 
 6. Right-click
 7. Double-click
