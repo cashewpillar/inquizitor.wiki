@@ -1,17 +1,10 @@
 ## TODO
 - [ ] Cleaning/ refactoring
-    - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
-    - [x] branch `get-results-teacher` > `rapid-dev`
     - [ ] cleaning @ branch `rapid-dev` 
-        - [x] pull main
-        - [x] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt'
-        - [x] review and refactor crud methods for each model
         - [ ] main, rapid-dev, diff:
             1. get_attempt_and_link > if not attempt OR ATTEMPT.IS_DONE, else: store crud update return to attempt
             2. get_attempt > return annotation = models.QuizAttempt
     - [ ] https://pypi.org/project/black/
-- [x] add documentation to readme (either screenshot or convert interactive doc to html)
-- [x] gitignore logs
 - [ ] read-answers endpoint, is it necessary?
 - [ ] test util for letting student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
@@ -40,9 +33,9 @@
 - [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
 
 ## TRY
-- [ ] [fastapi-users](https://github.com/fastapi-users/fastapi-users)
-- [ ] [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
-- [ ] integrate with auth0 or firebase
+- [fastapi-users](https://github.com/fastapi-users/fastapi-users)
+- [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
+- integrate with auth0 or firebase
 
 
 ## DEV
@@ -71,3 +64,15 @@
     - [github query: quiz, python](https://github.com/topics/quiz?l=python)
     - [github query: quiz api, python](https://github.com/search?l=Python&p=3&q=quiz+api&type=Repositories)
     - [github topic: api](https://github.com/topics/api?l=python)
+
+
+# ARCHIVE
+## TODO
+- [ ] Cleaning/ refactoring
+    - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
+    - [x] branch `get-results-teacher` > `rapid-dev`
+        - [x] pull main
+        - [x] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt'
+        - [x] review and refactor crud methods for each model
+- [x] add documentation to readme (either screenshot or convert interactive doc to html)
+- [x] gitignore logs
