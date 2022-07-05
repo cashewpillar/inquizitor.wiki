@@ -1,5 +1,5 @@
 ## TODO
-- [ ] Clean/ refactore code
+- [ ] Clean/ refactor code
     - [ ] review and merge rapid-dev
     - [ ] run https://pypi.org/project/black/ on main to clean the codebase
 - [ ] Add tables for input device data (cheating detection feature)
