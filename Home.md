@@ -1,4 +1,5 @@
 ## TODO
+- [ ] Verify that reading .env works (getting problems when using postgresql through .env)
 - [ ] Clean/ refactor code
     - [ ] review and merge rapid-dev
     - [ ] run https://pypi.org/project/black/ on main to clean the codebase
