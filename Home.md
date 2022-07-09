@@ -55,6 +55,10 @@
 - https://stackoverflow.com/questions/62688256/sqlalchemy-exc-nosuchmoduleerror-cant-load-plugin-sqlalchemy-dialectspostgre
 - https://devcenter.heroku.com/articles/git
 - pyproject.toml: must specify exact python version, e.g. 3.9.6 instead of ^3.9
+- `user not logged in`/`signature verification failed` when accessing secured resources (fastapi jwt auth), try:
+    - [x] login, logout, login, transact
+    - [ ] get_current_user > call Authorize first before db
+    - [ ] unset jwt upon first login, similar to logout logic
 
 ## DEV
 
