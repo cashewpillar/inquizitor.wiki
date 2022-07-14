@@ -1,5 +1,5 @@
 ## TODO
-- [ ] Verify that reading .env works (getting problems when using postgresql through .env)
+- [ ] Checkout new branch from rapid-dev and try to integrate auth0 or firebase for login
 - [ ] Clean/ refactor code
     - [ ] review and merge rapid-dev
     - [ ] run https://pypi.org/project/black/ on main to clean the codebase
@@ -45,7 +45,6 @@
 - [fastapi-users](https://github.com/fastapi-users/fastapi-users)
 - [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
 - [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
-- integrate with auth0 or firebase
 
 ## DEPLOYING TO HEROKU
 - https://dev.to/aurelmegn/how-to-deploy-poetry-based-fast-api-on-heroku-2hd6
