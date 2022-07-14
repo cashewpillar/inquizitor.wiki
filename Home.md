@@ -1,5 +1,6 @@
 ## TODO
 - [ ] Checkout new branch from rapid-dev and try to integrate auth0 or firebase for login
+- [ ] Try deploying other Fastapi apps (with login), search github or other platforms for open-source repositories
 - [ ] Clean/ refactor code
     - [ ] review and merge rapid-dev
     - [ ] run https://pypi.org/project/black/ on main to clean the codebase
