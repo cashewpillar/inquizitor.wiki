@@ -45,6 +45,7 @@
 ## TRY
 - [fastapi-users](https://github.com/fastapi-users/fastapi-users)
 - [fastapi_login](https://github.com/MushroomMaula/fastapi_login)
+- [fastapi: authx](https://github.com/yezz123/authx)
 - [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
 
 ## DEPLOYING TO HEROKU
