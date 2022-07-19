@@ -1,5 +1,4 @@
 ## TODO
-- [ ] Add question type field to QuizQuestionBase
 - [ ] Add tables for input device data (cheating detection feature)
     - [ ] search dummy mouse data to identify other necessary fields
     - [ ] create models
