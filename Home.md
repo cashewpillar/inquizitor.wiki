@@ -1,9 +1,5 @@
 ## TODO
-- [ ] Checkout new branch from rapid-dev and try to integrate auth0 or firebase for login
-- [ ] Try deploying other Fastapi apps (with login), search github or other platforms for open-source repositories
-- [ ] Clean/ refactor code
-    - [x] review and merge rapid-dev
-    - [ ] run https://pypi.org/project/black/ on main to clean the codebase
+- [ ] Add question type field to QuizQuestionBase
 - [ ] Add tables for input device data (cheating detection feature)
     - [ ] search dummy mouse data to identify other necessary fields
     - [ ] create models
@@ -97,5 +93,8 @@
         - [x] pull main
         - [x] test GET "/quizzes/": crud.quiz.get_multi_by_participant: answers pulled doesn't come from the latest attempt'
         - [x] review and refactor crud methods for each model
+    - [x] review and merge rapid-dev
+    - [x] run https://pypi.org/project/black/ on main to clean the codebase
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+    
