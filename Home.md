@@ -1,10 +1,5 @@
 ## TODO
-- [ ] Add tables for input device data (cheating detection feature)
-    - [ ] search dummy mouse data to identify other necessary fields
-    - [ ] create models
-    - [ ] test crud using dummy mouse data from web
-    - [ ] test api using ^
-- [ ] Clean the quiz models, remove unnecessary fields, also see https://github.com/Iionsroar/inquizitor/issues/15
+- [ ] Clean the quiz models, remove unnecessary fields
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] Add Test utility for letting a student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
@@ -13,27 +8,7 @@
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
-## INPUT DEVICE DATA
-#### MODELS OUTLINE (FOR REVIEW)
-*Attributes in common: quiz_id, student_id, attempt_id, question_id, timestamp
-1. Blur (x-y coordinate)
-2. Focus (x-y coordinate)
-3. Copy (content)
-4. Paste (content, location pasted)
-5. Left-click 
-6. Right-click
-7. Double-click
-* refer to thesis doc & frontend
-
 ## THESIS
-- [ ] Search mouse-tracking/ mouse log/ mouse dynamics data
-    - [Identifying potential cheaters by tracking their behaviors through mouse activities](https://data.mendeley.com/datasets/fxp4n6b7h5/2)
-    - https://data.mendeley.com/datasets/r9zwb4tvg5/1
-    - https://zenodo.org/record/3479756
-    - https://data.mendeley.com/datasets/vznyfcx9xk/2
-    - https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H4UQ2R
-    - https://www.impactcybertrust.org/dataset_view?idDataset=950
-    - continue google dataset search: key=`mouse dynamics`
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
 - [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
 
