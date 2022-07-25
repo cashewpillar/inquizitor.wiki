@@ -1,5 +1,6 @@
 ## TODO
 When done with issues & pull requests:
+- [ ] Clean existing tests, divide into crud tests and api tests
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] Add Test utility for letting a student to answer stuff prior
 - [ ] crud_quiz:: get_multi_by_participant:: return None for quiz["answers"] if due date has not yet passed
