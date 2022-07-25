@@ -1,6 +1,6 @@
 ## TODO
 When done with issues & pull requests:
-- [ ] Enhancement: https://fastapi.tiangolo.com/tutorial/path-operation-configuration/#tags-with-enums
+- [ ] Organize: https://fastapi.tiangolo.com/tutorial/path-operation-configuration/#tags-with-enums
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 - [ ] Clean existing tests, divide into crud tests and api tests
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
