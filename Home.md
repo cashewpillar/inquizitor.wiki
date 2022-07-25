@@ -1,5 +1,6 @@
 ## TODO
 When done with issues & pull requests:
+- [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 - [ ] Clean existing tests, divide into crud tests and api tests
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] Add Test utility for letting a student to answer stuff prior
