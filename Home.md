@@ -1,5 +1,6 @@
 ## TODO
 When done with issues & pull requests:
+- [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
 - [ ] Rename to inquizitor-ai? see https://namae.dev/
 - [ ] Organize: https://fastapi.tiangolo.com/tutorial/path-operation-configuration/#tags-with-enums
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
