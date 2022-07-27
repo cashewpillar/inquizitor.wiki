@@ -22,6 +22,11 @@ When done with issues & pull requests:
 - [fastapi: authx](https://github.com/yezz123/authx)
 - [Migrations](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
 
+## FASTAPI
+- https://github.com/awtkns/fastapi-crudrouter
+- https://github.com/dmontagu/fastapi-utils
+
+
 ## DEPLOYING TO HEROKU
 - https://dev.to/aurelmegn/how-to-deploy-poetry-based-fast-api-on-heroku-2hd6
     - https://github.com/sdkcodes/heroku-config
