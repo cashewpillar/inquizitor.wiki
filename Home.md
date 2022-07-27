@@ -90,10 +90,10 @@ When done with issues & pull requests:
 ## Outline of models for input device data:
 Fields in common: quiz_id, student_id, attempt_id, question_id, timestamp
 Models and their respective fields:
-    1. **Blur:** ~~x-y coordinate~~
-    2. **Focus:**  ~~x-y coordinate~~
-    3. **Copy:** ~~content~~
-    4. **Paste:** ~~content, location pasted~~
-    5. **Left-click** 
-    6. **Right-click**
-    7. **Double-click**
+1. **Blur:** ~~x-y coordinate~~
+2. **Focus:**  ~~x-y coordinate~~
+3. **Copy:** ~~content~~
+4. **Paste:** ~~content, location pasted~~
+5. **Left-click** 
+6. **Right-click**
+7. **Double-click**
