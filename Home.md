@@ -78,3 +78,11 @@ When done with issues & pull requests:
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
     
+## Data sources that might contain useful input device data:
+  - [Identifying potential cheaters by tracking their behaviors through mouse activities](https://data.mendeley.com/datasets/fxp4n6b7h5/2)
+  - https://data.mendeley.com/datasets/r9zwb4tvg5/1
+  - https://zenodo.org/record/3479756
+  - https://data.mendeley.com/datasets/vznyfcx9xk/2
+  - https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H4UQ2R
+  - https://www.impactcybertrust.org/dataset_view?idDataset=950
+  - continue google dataset search: key=`mouse dynamics`
