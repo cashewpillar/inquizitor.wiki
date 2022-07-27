@@ -86,3 +86,14 @@ When done with issues & pull requests:
   - https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H4UQ2R
   - https://www.impactcybertrust.org/dataset_view?idDataset=950
   - continue google dataset search: key=`mouse dynamics`
+
+## Outline of models for input device data:
+Fields in common: quiz_id, student_id, attempt_id, question_id, timestamp
+Models and their respective fields:
+    1. **Blur:** ~~x-y coordinate~~
+    2. **Focus:**  ~~x-y coordinate~~
+    3. **Copy:** ~~content~~
+    4. **Paste:** ~~content, location pasted~~
+    5. **Left-click** 
+    6. **Right-click**
+    7. **Double-click**
