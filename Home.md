@@ -1,5 +1,7 @@
 ## TODO
 When done with issues & pull requests:
+- [ ] **[Louis]** Continue dev @    
+    ![image](https://user-images.githubusercontent.com/65220389/181259480-1719c214-8e91-4356-a8ba-4f3258e00171.png)
 - [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
 - [ ] Rename to inquizitor-ai? see https://namae.dev/
 - [ ] Organize: https://fastapi.tiangolo.com/tutorial/path-operation-configuration/#tags-with-enums
