@@ -1,6 +1,6 @@
 ## TODO
 When done with issues & pull requests:
-- [ ] Check if test case is present for deleting records with relationships
+- [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] **[Louis]** Continue dev @    
     ![image](https://user-images.githubusercontent.com/65220389/181259480-1719c214-8e91-4356-a8ba-4f3258e00171.png)
 - [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
