@@ -1,5 +1,6 @@
 ## TODO
 When done with issues & pull requests:
+- [ ] Update all methods that use factories to get object itself as input instead  of id
 - [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
