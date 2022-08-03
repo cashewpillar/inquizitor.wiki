@@ -1,7 +1,6 @@
 ## TODO
 Open issues for these:
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
-- [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 
 When done with issues & pull requests:
@@ -84,6 +83,7 @@ When done with issues & pull requests:
     - [x] run https://pypi.org/project/black/ on main to clean the codebase
 - [x] add documentation to readme (either screenshot or convert interactive doc to html)
 - [x] gitignore logs
+- [x] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
     
 ## Data sources that might contain useful input device data:
   - [Identifying potential cheaters by tracking their behaviors through mouse activities](https://data.mendeley.com/datasets/fxp4n6b7h5/2)
