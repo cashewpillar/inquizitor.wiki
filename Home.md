@@ -1,5 +1,5 @@
 ## TODO
-Create issues for these:
+Open issues for these:
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
