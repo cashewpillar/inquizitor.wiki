@@ -1,12 +1,15 @@
 ## TODO
-When done with issues & pull requests:
-- [ ] Update all methods that use factories to get object itself as input instead  of id
-- [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
+Create issues for these:
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Add initial-data option to get real-world quiz data from available APIs (and note to user that it requires internet connection)
+- [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
+
+When done with issues & pull requests:
+\* Cleaning code, perfectionist-type agenda, I resolve to not do these
+- [ ] Update all methods that use factories to get object itself as input instead  of id
+- [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
 - [ ] Rename to inquizitor-ai? see https://namae.dev/
 - [ ] Organize: https://fastapi.tiangolo.com/tutorial/path-operation-configuration/#tags-with-enums
-- [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 - [ ] Clean existing tests, divide into crud tests and api tests
 - [ ] Ponder: `read-answers endpoint, is it necessary?`
 - [ ] Add Test utility for letting a student to answer stuff prior
