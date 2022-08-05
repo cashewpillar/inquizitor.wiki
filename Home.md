@@ -1,5 +1,4 @@
 ## TODO
-Open issues for these:
 - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
