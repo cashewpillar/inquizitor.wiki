@@ -1,4 +1,4 @@
-**To Do: ** Create a documentation and aggregate all resources
+**To Do:** Create a documentation and aggregate all resources
 
 - https://dev.to/aurelmegn/how-to-deploy-poetry-based-fast-api-on-heroku-2hd6
     - https://github.com/sdkcodes/heroku-config
