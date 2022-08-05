@@ -5,6 +5,7 @@ Open issues for these:
 - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
 
 When done with issues & pull requests:
+
 \* Cleaning code, perfectionist-type agenda, I resolve to not do these
 - [ ] Update all methods that use factories to get object itself as input instead  of id
 - [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
