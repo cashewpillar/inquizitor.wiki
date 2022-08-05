@@ -8,9 +8,10 @@
 - https://devcenter.heroku.com/articles/git
 - pyproject.toml: must specify exact python version, e.g. 3.9.6 instead of ^3.9
 
-
 **Check Out Deploy Actions**
-- https://github.com/Iionsroar/internship-management-system/actions/new
-- https://docs.github.com/en/actions/quickstart
 - https://docs.github.com/en/rest/guides/delivering-deployments
+
+**Others**
 - https://docs.github.com/en/developers/apps/guides/using-the-github-api-in-your-app
+- https://docs.github.com/en/actions/quickstart
+- https://github.com/Iionsroar/internship-management-system/actions/new
