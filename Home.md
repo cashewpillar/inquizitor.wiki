@@ -35,16 +35,6 @@ When done with issues & pull requests:
 - https://github.com/dmontagu/fastapi-utils
 
 
-## DEPLOYING TO HEROKU
-- https://dev.to/aurelmegn/how-to-deploy-poetry-based-fast-api-on-heroku-2hd6
-    - https://github.com/sdkcodes/heroku-config
-- https://devcenter.heroku.com/articles/procfile#procfile-naming-and-location
-- https://devcenter.heroku.com/articles/heroku-postgresql#connecting-in-python
-- https://stackoverflow.com/questions/62688256/sqlalchemy-exc-nosuchmoduleerror-cant-load-plugin-sqlalchemy-dialectspostgre
-- https://devcenter.heroku.com/articles/git
-- pyproject.toml: must specify exact python version, e.g. 3.9.6 instead of ^3.9
-
-
 ## DEV
 
 - [HTTPie](https://github.com/httpie/httpie): user-friendly command-line HTTP client for the API era
