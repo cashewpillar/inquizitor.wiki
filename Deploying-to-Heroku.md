@@ -1,3 +1,4 @@
+**To Do:** Create Workflow/ Action for deploying to Heroku
 **To Do:** Create a documentation and aggregate all resources
 
 - pyproject.toml: must specify exact python version, e.g. 3.9.6 instead of ^3.9
