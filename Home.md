@@ -1,5 +1,6 @@
 ## TODO
-- [ ] Use Docker
+- [ ] Read on https://fastapi.tiangolo.com/deployment/versions/
+    - [ ] Use Docker
     - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
     - [ ] Continuous Deployment to Azure (using student plan)
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
