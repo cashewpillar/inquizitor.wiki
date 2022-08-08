@@ -1,5 +1,5 @@
 ## TODO
-- [ ] Read on https://fastapi.tiangolo.com/deployment/docker/
+- [ ] [Read on https://fastapi.tiangolo.com/deployment/docker/](https://fastapi.tiangolo.com/deployment/docker/#docker-image-with-poetry)
     - [ ] Use Docker
     - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
     - [ ] Continuous Deployment to Azure (using student plan)
