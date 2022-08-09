@@ -6,9 +6,7 @@
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 
-When done with issues & pull requests:
-
-\* Cleaning code, perfectionist-type agenda, I resolve to not do these
+Cleaning code, perfectionist-type agenda, I resolve to not do these:
 - [ ] Update all methods that use factories to get object itself as input instead  of id
 - [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
 - [ ] Rename to inquizitor-ai? see https://namae.dev/
