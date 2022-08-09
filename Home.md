@@ -2,6 +2,7 @@
 - [ ] Deploy
     - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
     - [ ] Continuous Deployment to Azure (using student plan)
+- [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 
