@@ -1,6 +1,5 @@
 ## TODO
-- [ ] Try https://hub.docker.com/_/postgres
-    - [ ] Use Docker
+- [ ] Deploy
     - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
     - [ ] Continuous Deployment to Azure (using student plan)
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
