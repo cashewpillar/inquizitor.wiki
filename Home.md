@@ -53,6 +53,7 @@ When done with issues & pull requests:
 
 **REFERENCES**
 
+- [Full Stack FastAPI PostgreSQL Boilerplate](https://github.com/tiangolo/full-stack-fastapi-postgresql)
 - [Quiz API](https://quizapi.io/docs/1.0/endpoints)
 - [Django quiz app](https://data-flair.training/blogs/create-quiz-application-python-django/)
 - [Django quiz app 2](https://techvidvan.com/tutorials/quiz-web-app-python-django/)
