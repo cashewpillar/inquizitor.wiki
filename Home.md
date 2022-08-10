@@ -1,5 +1,5 @@
 ## TODO
-- [ ] Deploy
+- [ ] [Cannot Proceed: Card Problems] Deploy
     - [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
     - [ ] Continuous Deployment to Azure (using student plan)
 - [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
