@@ -1,7 +1,13 @@
 ## TODO
 - [ ] Heroku: connect to postgres by setting `heroku.yml` job's env to use secret postgres uri
     - ALSO MOVE --build to docker options
-    ![image](https://user-images.githubusercontent.com/65220389/184382971-01ce52f5-fd8e-450d-9cec-cfed678b5376.png)
+        ![image](https://user-images.githubusercontent.com/65220389/184382971-01ce52f5-fd8e-450d-9cec-cfed678b5376.png)
+    - REFS:
+        - https://devcenter.heroku.com/articles/connecting-heroku-postgres#connection-permissions
+        - https://devcenter.heroku.com/categories/heroku-postgres
+    - https://stackoverflow.com/questions/41804507/h14-error-in-heroku-no-web-processes-running
+    - https://dev.to/analythium/deploying-shiny-apps-to-heroku-with-docker-and-github-actions-2687
+    - https://devcenter.heroku.com/articles/local-development-with-docker-compose
 - [ ] [Cannot Proceed: Card Problems] Deploy
     - [ ] Continuous Delivery to Azure (using student plan)
 - [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
