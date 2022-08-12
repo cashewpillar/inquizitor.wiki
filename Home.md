@@ -1,8 +1,7 @@
 ## TODO
-- [ ] Delete `heroku` branch and move config files to github gist (?) - the snippet thing, then link here at wiki new page `Deploying to Heroku`
-    - https://devcenter.heroku.com/articles/container-registry-and-runtime
+- [ ] Heroku: connect to postgres by setting `heroku.yml` job's env to use secret postgres uri
 - [ ] [Cannot Proceed: Card Problems] Deploy
-    - [ ] Continuous Deployment to Azure (using student plan)
+    - [ ] Continuous Delivery to Azure (using student plan)
 - [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
