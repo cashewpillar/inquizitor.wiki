@@ -2,6 +2,8 @@
 - [ ] Heroku: connect to postgres by setting `heroku.yml` job's env to use secret postgres uri
     - ALSO MOVE --build to docker options
         ![image](https://user-images.githubusercontent.com/65220389/184382971-01ce52f5-fd8e-450d-9cec-cfed678b5376.png)
+    - OPTIONS:
+        - 
     - REFS:
         - https://devcenter.heroku.com/articles/connecting-heroku-postgres#connection-permissions
         - https://devcenter.heroku.com/categories/heroku-postgres
