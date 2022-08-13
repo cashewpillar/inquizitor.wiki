@@ -19,6 +19,7 @@ Models and their respective fields:
 7. **Double-click**
 
 ## Archived To-Do List
+- [x] Heroku: connect to postgres by setting `heroku.yml` job's env to use secret postgres uri
 - [ ] Cleaning/ refactoring
     - [x] Update question and quiz endpoints to use the new [Dependency](https://fastapi.tiangolo.com/tutorial/dependencies/#fastapi-plug-ins) functions
     - [x] branch `get-results-teacher` > `rapid-dev`
