@@ -1,4 +1,5 @@
 ## TODO
+- [ ] Make a list of actual commands to be ran on staging/ production
 - [ ] [Cannot Proceed: Card Problems] Deploy
     - [ ] Continuous Delivery to Azure (using student plan)
 - [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
