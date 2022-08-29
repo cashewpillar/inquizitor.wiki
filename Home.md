@@ -1,7 +1,5 @@
 ## TODO
 - [ ] Make a list of actual commands to be ran on staging/ production
-- [ ] [Cannot Proceed: Card Problems] Deploy
-    - [ ] Continuous Delivery to Azure (using student plan)
 - [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
