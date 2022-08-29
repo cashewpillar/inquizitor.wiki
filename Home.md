@@ -38,11 +38,6 @@ Cleaning code, perfectionist-type agenda, I resolve to not do these:
 - [HTTPie](https://github.com/httpie/httpie): user-friendly command-line HTTP client for the API era
 - [Black](https://black.vercel.app/): uncompromising Python code formatter, makes code review faster by producing the smallest diffs possible
 
-**SUBLIME3**
-
-- [vertical split](https://forum.sublimetext.com/t/how-to-split-window-vertically/3652/2) USE: alt+shift+8
-- [switch editor window](https://stackoverflow.com/questions/38447486/in-sublime-how-to-switch-between-panels-in-a-2-column-view/38447556)
-
 **GIT**
 
 - `git clone Work:username/repo.git`
@@ -56,7 +51,3 @@ Cleaning code, perfectionist-type agenda, I resolve to not do these:
 - [Google search](https://www.google.com/search?q=python+models+for+quiz+taking&oq=python+models+for+quiz+taking&aqs=chrome..69i57.6841j0j7&sourceid=chrome&ie=UTF-8)
 - [Quiz models](https://github.com/learningequality/kolibri/blob/release-v0.15.x/kolibri/core/exams/models.py)
 - Canvas [Quizzes](https://canvas.instructure.com/doc/api/quizzes.html#method.quizzes/quizzes_api.index), [Quiz Questions](https://canvas.instructure.com/doc/api/quiz_questions.html), [Poll Choices](https://canvas.instructure.com/doc/api/poll_choices.html)
-- searching...
-    - [github query: quiz, python](https://github.com/topics/quiz?l=python)
-    - [github query: quiz api, python](https://github.com/search?l=Python&p=3&q=quiz+api&type=Repositories)
-    - [github topic: api](https://github.com/topics/api?l=python)
