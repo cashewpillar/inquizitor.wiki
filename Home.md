@@ -18,6 +18,21 @@ Cleaning code, perfectionist-type agenda, I resolve to not do these:
 - [ ] Ensure that quiz-user combination is unique, see `\inquizitor\inquizitor\api\api_v1\endpoints\quiz\quiz.py`
 - [ ] Update factories (new model factory attributes), see `\inquizitor\inquizitor\tests\factories.py`
 
+## Routing Stuff
+- Starlette
+https://github.com/encode/starlette/issues/1008
+https://github.com/encode/starlette/pull/1010
+https://github.com/tiangolo/fastapi/issues/1127
+https://www.starlette.io/responses/#redirectresponse
+https://www.starlette.io/responses/
+https://www.starlette.io/requests/
+https://www.uvicorn.org/settings/#http
+- FastAPI
+https://github.com/tiangolo/fastapi/issues/731
+https://github.com/tiangolo/fastapi/issues/2060
+https://fastapi.tiangolo.com/tutorial/middleware/?h=starlette#create-a-middleware
+
+
 ## THESIS
 - [ ] Should users be unable to create accounts? Admin will create accounts from an email list instead (import)
 - [ ] Should superusers and teachers also be able to answer a quiz for testing purposes?
