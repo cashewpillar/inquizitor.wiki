@@ -4,6 +4,11 @@
 - [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
 
+## Data Collection Environment Guidelines
+- run initial-data
+- reset password for first admin, teacher and student
+- add mock exam `--has-attempts=0`
+
 Cleaning code, perfectionist-type agenda, I resolve to not do these:
 - [ ] Update all methods that use factories to get object itself as input instead  of id
 - [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
