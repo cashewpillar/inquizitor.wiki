@@ -12,5 +12,6 @@ test case:
 - parallel/ concurrent quiz answering
 - web app check up 
 
-### Test (by section)
-wip
+### Production
+initial data w/o quizzes & attempts & student acc
+`heroku run python main.py initial-data --no-quizzes=1 --secure-first-users=1 --app inquizitor-prod`
