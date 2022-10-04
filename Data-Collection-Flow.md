@@ -15,3 +15,6 @@ test case:
 ### Production
 initial data w/o quizzes & attempts & student acc
 `heroku run python main.py initial-data --no-quizzes=1 --secure-first-users=1 --app inquizitor-prod`
+
+mock exam: `
+heroku run python main.py add-exam mock-exam.txt --has-attempts=0 --blanks-case-sensitive=0 --app inquizitor-test`
