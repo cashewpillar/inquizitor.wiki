@@ -1,4 +1,23 @@
-### Quick tests (by team)
+### Production
+0. requisites
+    - download Heroku CLI
+    - login to Heroku by running `heroku login` from project repository
+
+1. add initial data w/o quizzes & attempts & student acc:
+`heroku run python main.py initial-data --no-quizzes=1 --secure-first-users=1 --app inquizitor-prod`
+    - NOTE: this resets the database and should only be ran once
+
+2. add mock exam:
+`heroku run python main.py add-exam mock-exam.txt --has-attempts=0 --blanks-case-sensitive=0 --app inquizitor-prod`
+
+3. create accounts from exported responses file:
+    - clone this repository
+    - add `respondents.csv` file to `inquizitor\data`
+    - run `python main.py create-accounts inquizitor\data\respondents.csv`
+
+---
+
+### Quick Testing
 initial data w/o attempts: 
 `heroku run python main.py initial-data --use-realistic-data=1 --has-attempts=0 --app inquizitor-test`
 
@@ -11,10 +30,3 @@ accounts:
 test case:
 - parallel/ concurrent quiz answering
 - web app check up 
-
-### Production
-initial data w/o quizzes & attempts & student acc
-`heroku run python main.py initial-data --no-quizzes=1 --secure-first-users=1 --app inquizitor-prod`
-
-mock exam: `
-heroku run python main.py add-exam mock-exam.txt --has-attempts=0 --blanks-case-sensitive=0 --app inquizitor-prod`
