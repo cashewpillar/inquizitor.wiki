@@ -12,8 +12,7 @@
 
 3. create accounts from exported responses file:
     - clone this repository
-    - add `respondents.csv` file to `inquizitor\data`
-    - run `python main.py create-accounts inquizitor\data\respondents.csv`
+    - add csv files inside the clone repository
     - for the cheating group, run `python main.py create-accounts cheaters.csv inquizitor-prod --is-cheater-dataset=1`
     - for the non-cheating group, run `python main.py create-accounts noncheaters.csv inquizitor-prod --is-cheater-dataset=0`
 ---
