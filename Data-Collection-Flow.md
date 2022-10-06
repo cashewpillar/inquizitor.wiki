@@ -14,8 +14,8 @@
     - clone this repository
     - add `respondents.csv` file to `inquizitor\data`
     - run `python main.py create-accounts inquizitor\data\respondents.csv`
-    - for the cheating group, run `python main.py create-accounts cheaters.csv --is-cheater-dataset=1`
-    - for the non-cheating group, run `python main.py create-accounts noncheaters.csv --is-cheater-dataset=0`
+    - for the cheating group, run `python main.py create-accounts cheaters.csv inquizitor-prod --is-cheater-dataset=1`
+    - for the non-cheating group, run `python main.py create-accounts noncheaters.csv inquizitor-prod --is-cheater-dataset=0`
 ---
 
 ### Quick Testing
