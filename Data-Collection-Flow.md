@@ -32,3 +32,17 @@ accounts:
 test case:
 - parallel/ concurrent quiz answering
 - web app check up 
+---
+### QUIZ APP BRIEFING
+
+- make sure form has been answered
+- access to application
+  - check email for account credentials
+  - use chrome
+- nature of quiz app & cheating detection (? discuss quiz actions?)
+- instructions for answering quiz
+  - for cheating group:
+    - incentives to get high score thru cheating means
+    - without using other device (?)
+  - for non-cheating group:
+    - incentives to not cheat and get over the quiz peacefully, hassle-free
