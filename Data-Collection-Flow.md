@@ -15,6 +15,8 @@
     - add csv files inside the clone repository
     - for the cheating group, run `python main.py create-accounts cheaters.csv inquizitor-prod --is-cheater-dataset=1`
     - for the non-cheating group, run `python main.py create-accounts noncheaters.csv inquizitor-prod --is-cheater-dataset=0`
+    - alternatively, generating accounts directly through the database url would be faster:
+        `main.py create-students-on-db respondents.csv DB_URL`
 ---
 
 ### Quick Testing
