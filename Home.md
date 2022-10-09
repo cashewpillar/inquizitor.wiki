@@ -1,15 +1,7 @@
-## TODO
-- [ ] Make a list of actual commands to be ran on staging/ production
-- [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
-- [ ] Check if test case is present for deleting records with relationships (ALL models)
-- [ ] Create enhancement request at kweeznuts repository: loading screen (progress bar/ circle icon or smth) for longer transactions
-
-## Data Collection Environment Guidelines
-- run initial-data
-- reset password for first admin, teacher and student
-- add mock exam `--has-attempts=0`
 
 Cleaning code, perfectionist-type agenda, I resolve to not do these:
+- [ ] Read on [Semantic Versioning](https://semver.org/) conventions.
+- [ ] Check if test case is present for deleting records with relationships (ALL models)
 - [ ] Update all methods that use factories to get object itself as input instead  of id
 - [ ] Update all CRUD methods to use sqlalchemy join method instead of so much customizations (see quiz_action crud)
 - [ ] Rename to inquizitor-ai? see https://namae.dev/
@@ -52,9 +44,7 @@ https://fastapi.tiangolo.com/tutorial/middleware/?h=starlette#create-a-middlewar
 - https://github.com/awtkns/fastapi-crudrouter
 - https://github.com/dmontagu/fastapi-utils
 
-
 ## DEV
-
 - [HTTPie](https://github.com/httpie/httpie): user-friendly command-line HTTP client for the API era
 - [Black](https://black.vercel.app/): uncompromising Python code formatter, makes code review faster by producing the smallest diffs possible
 
