@@ -16,7 +16,7 @@
     - for the cheating group, run `python main.py create-accounts cheaters.csv inquizitor-prod --is-cheater-dataset=1`
     - for the non-cheating group, run `python main.py create-accounts noncheaters.csv inquizitor-prod --is-cheater-dataset=0`
     - alternatively, generating accounts directly through the database url would be faster:
-        `main.py create-students-on-db respondents.csv DB_URL`
+        `main.py create-accounts-on-db respondents.csv DB_URL`
 
 4. update cheater dataset:
     - `main.py toggle-cheater-dataset test.txt <IS_CHEATER_DATASET> <DB_URL>`
