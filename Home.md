@@ -1,5 +1,6 @@
 Todo:
 - [ ] rename from thesis_model.pkl to `ml-cheating-detection.pkl`
+- [ ] add intro section to readme, w/ logo and all that tags stuff for promotion
 
 
 Cleaning code, perfectionist-type agenda, I resolve to not do these:
